@@ -1,7 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/csshen/chatbot/wiki)
-* [Deep Learning]()
+* [Deep Learning](https://github.com/csshen/chatbot/wiki/Deep-Learning)
 
 **Getting Started**
 
