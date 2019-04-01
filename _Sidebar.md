@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home]()
+* [Home](https://github.com/csshen/chatbot/wiki)
 * [Recurrent Neural Nets]()
 
 **Getting Started**
