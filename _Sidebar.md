@@ -11,3 +11,4 @@
 
 **Extras**
 * [Downloads](https://github.com/csshen/chatbot/wiki/Downloads)
+* [Additional Reading](https://github.com/csshen/chatbot/wiki/Additional-Reading)
