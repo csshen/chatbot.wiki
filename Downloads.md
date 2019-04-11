@@ -1,5 +1,3 @@
-# Downloads
-
 This page is for all downloads and dependencies required to build this repository.
 
 * [Python 3](https://www.python.org/downloads/)
