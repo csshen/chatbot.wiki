@@ -14,7 +14,7 @@
 
 * [Tensorflow](https://www.tensorflow.org/tutorials)
 * [Dataset](https://github.com/csshen/chatbot/wiki/Dataset)
-* [Python Implementation](https://www.youtube.com/watch?v=dvOnYLDg8_Y&vl=en)
+* [Python Implementation](https://github.com/csshen/chatbot)
 
 **Extras**
 * [Downloads](https://github.com/csshen/chatbot/wiki/Downloads)
