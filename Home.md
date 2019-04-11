@@ -1,5 +1,5 @@
 ![](https://hubtype.com/images/chatbot-for-website.png)
-> Image courtesy of https://hubtype.com
+> Image courtesy of https://hubtype.com/images/chatbot-for-website.png
 
 # Welcome to the Chatbot Wiki!
 
@@ -12,4 +12,4 @@ This project was inspired by [this](https://www.youtube.com/watch?v=dvOnYLDg8_Y&
 
 ## Purpose
 
-The purpose of this wiki is to provide linguistic and computational context and examples surrounding the development of chatbots.
+The purpose of this wiki is to provide linguistic and computational context surrounding the development of chatbots. This includes reviewing the various approaches and methodologies employed, and each of their advantages and disadvantages. Furthermore, the wiki aims to provide useful examples to reinforce high level concepts.
