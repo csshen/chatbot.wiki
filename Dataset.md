@@ -4,7 +4,7 @@ In order to train our model so that it can produce meaningful responses, we must
 
 [Here](https://www.reddit.com/r/datasets/comments/3bxlg7/i_have_every_publicly_available_reddit_comment/) for direct download.
 
-[Here](https://www.reddit.com/r/bigquery/comments/3cej2b/17_billion_reddit_comments_loaded_on_bigquery/) available on BigQuery.
+[Here](https://www.reddit.com/r/bigquery/comments/3cej2b/17_billion_reddit_comments_loaded_on_bigquery/) on BigQuery.
 
 This dataset is quite massive (1 terabyte uncompressed) and a portion of it (one month) will be more that sufficient for training our model. Reddit, specifically its comments section, is a good place to obtain training data because comments are already organized in a parent-child relationship; they are already formatted in a statement-response dialog, perfect for training a chatbot model.
 
