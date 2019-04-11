@@ -12,7 +12,8 @@ The most famous ontologies include:
 
 Figure 1: Example of an ontology representing relationships between companies. In the ontology, employee _Bob Jones_ is a hyponym of company _Widgets, Inc._ They are connected by an employer-employee relationship.
 
-> Image courtesy of https://enterprise-knowledge.com/cms/assets/uploads/2017/02/Ontology_Design.png
+> Image courtesy of 
+> https://enterprise-knowledge.com/cms/assets/uploads/2017/02/Ontology_Design.png
 
 ## Wordnet
 
