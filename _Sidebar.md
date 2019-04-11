@@ -7,7 +7,7 @@
 **Methodologies**
 
 * [Bag of Words](https://github.com/csshen/chatbot/wiki/Bag-of-Words)
-* [Ontology](https://github.com/csshen/chatbot/wiki/Ontology)
+* [Ontology Based](https://github.com/csshen/chatbot/wiki/Ontology-Based-Chatbots)
 * [Deep Learning](https://github.com/csshen/chatbot/wiki/Deep-Learning)
 
 **Getting Started**
