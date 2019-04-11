@@ -2,8 +2,12 @@
 
 * [Home](https://github.com/csshen/chatbot/wiki)
 * [History](https://github.com/csshen/chatbot/wiki/History)
+
+**Methodologies**
+
+* [Bag of Words](https://github.com/csshen/chatbot/wiki/Bag-of-Words)
+* [Ontology](https://github.com/csshen/chatbot/wiki/Ontology)
 * [Deep Learning](https://github.com/csshen/chatbot/wiki/Deep-Learning)
-* [Ontologies](https://github.com/csshen/chatbot/wiki/Ontologies)
 
 **Getting Started**
 
