@@ -1,4 +1,5 @@
 # The Bag of Words Language Model
 
-simplistic
-naive model
+The Bag of Words approach describes a simple statistical model that can be used to assign meaning to individual words and whole texts based on surrounding context. It is mainly used to identify features of words and texts and classify them, such as how positive or negative a text is. One particular use case of the bag of words model is email filtering. The bag of words Model is often used to separate spam and ham (not spam) emails.
+
+The bag of words model can achieve this by calculating conditional probabilities of words based on their contexts and appearances in a lookup table (generated from an applicable corpus). The bag of words model is a quick and dirty method extracting the overall sentiment of a text and encoding it into a vectorized format. As such, it is not very useful in the context of creating a chatbot unless paired with one of the other methodologies listed in the Wiki. However, the bag of words model offers an efficient method in extracting very basic information from a text and conveying it to the backend of a chatbot. Early chatbots did rely on this method however, and would use conditional probabilities formed from all the words in the text to map onto one of many hardcoded responses. This was a good starting point, but chatbots soon outgrew this as it did not scale beyond hardcoded responses and could not form new and novel phrases.
