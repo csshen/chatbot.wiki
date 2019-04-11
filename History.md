@@ -16,8 +16,8 @@ In his paper, Turing envisioned a namesake "Turing Test", in which a computer wo
 
 <div align="center">
 <a title="Juan Alberto Sánchez Margallo [CC BY 2.5 (https://creativecommons.org/licenses/by/2.5)], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Turing_test_diagram.png"><img width="512" alt="Turing test diagram" src="https://upload.wikimedia.org/wikipedia/commons/5/55/Turing_test_diagram.png"></a>
-<p>Figure 2: The Turing Test in practice: Human evaluator (C) holds two conversations, one with the chatbot (A), and one with another human (B). The evaluator determines, to the best of his ability, whether (A) of (B) is human.</p>
 </div>
+<p>Figure 2: The Turing Test in practice: Human evaluator (C) holds two conversations, one with the chatbot (A), and one with another human (B). The evaluator determines, to the best of his ability, whether (A) of (B) is human.</p>
 
 > Image courtesy of https://commons.wikimedia.org/wiki/File:Turing_test_diagram.png
 
