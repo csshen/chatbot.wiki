@@ -2,7 +2,6 @@
 
 * [Home](https://github.com/csshen/chatbot/wiki)
 * [History](https://github.com/csshen/chatbot/wiki/History)
-* [Dialog Agents](https://github.com/csshen/chatbot/wiki/Dialog-Agents)
 
 **Methodologies**
 
