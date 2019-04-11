@@ -2,7 +2,7 @@
 
 In order to train our model so that it can produce meaningful responses, we must provide it with training data. The model improves when more training data is applied, so a sufficiently large dataset should be used. The dataset used for this project consists of a Reddit comment corpus and can be found:
 
-[Here](https://www.reddit.com/r/datasets/comments/3bxlg7/i_have_every_publicly_available_reddit_comment/) for direct download and
+[Here](https://www.reddit.com/r/datasets/comments/3bxlg7/i_have_every_publicly_available_reddit_comment/) for direct download.
 
 [Here](https://www.reddit.com/r/bigquery/comments/3cej2b/17_billion_reddit_comments_loaded_on_bigquery/) available on BigQuery.
 
