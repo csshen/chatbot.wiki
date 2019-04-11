@@ -7,8 +7,8 @@ This wiki is intended for those who are interested in learning about how chatbot
 
 ## Motivation
 
-This project was inspired by [this](https://www.youtube.com/watch?v=dvOnYLDg8_Y&list=PLQVvvaa0QuDdc2k5dwtDTyT9aCja0on8j
-) Youtube tutorial series, Loebner Prize winning chatbot [Mitsuku](https://www.pandorabots.com/mitsuku/), and my Language & Computers linguistics course. This project was a learning experience and way to get familiar with various chatbot development approaches, specifically deep learning, in the contexts of linguistics and natural language processing. 
+This project was inspired by user sentdex's [Youtube tutorial series](https://www.youtube.com/watch?v=dvOnYLDg8_Y&list=PLQVvvaa0QuDdc2k5dwtDTyT9aCja0on8j
+), Loebner Prize winning chatbot [Mitsuku](https://www.pandorabots.com/mitsuku/), and my Language & Computers linguistics course. This project was a learning experience and way to get familiar with various chatbot development approaches, specifically deep learning, in the contexts of linguistics and natural language processing. 
 
 ## Purpose
 
