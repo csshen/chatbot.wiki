@@ -1,15 +1,19 @@
 # Reddit Corpus
 
-In order to train our model so it can get to the point where it can produce meaningful responses, we must provide it with training data. The model improves when more training data is applied, so a sufficiently large dataset should be used. The dataset used for this project consists of a Reddit comment corpus and can be found:
+In order to train our model so that it can produce meaningful responses, we must provide it with training data. The model improves when more training data is applied, so a sufficiently large dataset should be used. The dataset used for this project consists of a Reddit comment corpus and can be found:
 
 [Here](https://www.reddit.com/r/datasets/comments/3bxlg7/i_have_every_publicly_available_reddit_comment/) for direct download and
 
 [Here](https://www.reddit.com/r/bigquery/comments/3cej2b/17_billion_reddit_comments_loaded_on_bigquery/) available on BigQuery.
 
-This dataset is quite massive (1 terabyte uncompressed) and will be more that sufficient for training our model. Reddit, specifically its comments section, is a good place to obtain training data because comments are already organized in a parent-child relationship; they are already formatted in a statement-response dialog, perfect for training a chatbot model.
-
+This dataset is quite massive (1 terabyte uncompressed) and a portion of it (one month) will be more that sufficient for training our model. Reddit, specifically its comments section, is a good place to obtain training data because comments are already organized in a parent-child relationship; they are already formatted in a statement-response dialog, perfect for training a chatbot model.
 
 An example of an entry of the dataset is shown in the JSON object below. As you can see, each object as useful attributes such as an ID to its parent comment, the number of upvotes the comment received, the timestamp, and the body of the comment itself. The upvotes attribute can be used to filter comments by quality; training the model with high quality comments (more upvotes) should produce a better model. Furthermore, the dataset includes a subreddit attribute, which allows the filtering of specific communities / topics. Training the model on a specific subreddit will yield a chatbot focused on a single subject. 
+
+Suggestions on Where to Start
+* /r/AskReddit
+* /r/IAmA
+* /r/todayilearned
 
 ```
 {
