@@ -1,12 +1,14 @@
+![](https://hubtype.com/images/chatbot-for-website.png)
+> Image courtesy of https://hubtype.com
+
 # Welcome to the Chatbot Wiki!
 
-This wiki is intended for anyone who is interested in learning about how chatbots work and what goes into designing one. A chatbot is a program designed to simulate conversation with another human. Good chatbots should generate coherent and concise replies directly to the user. This has been historically difficult as [Natural Language Processing (NLP)](https://en.wikipedia.org/wiki/Natural_language_processing) is complex and daunting task, one that computers have struggled with since they were conceived. However, because of new methodologies and breakthroughs in the NLP, chatbots have seen vast improvements in recent years. This wiki is meant to give a history of the development of chatbots and insight into the different methodologies used in developing chatbots. One such methodology that has gained traction recently is a Sequence to Sequence (Seq2Seq) learning, a deep learning model which is implemented in the code section of this repository.
-
+This wiki is intended for those who are interested in learning about how chatbots work and what goes into designing one. A chatbot is a program designed to simulate conversation with another human. Good chatbots should generate coherent and concise replies directly to the user. This has been historically difficult as [Natural Language Processing (NLP)](https://en.wikipedia.org/wiki/Natural_language_processing) is complex and daunting task, one that computers have struggled with since they were conceived. However, because of new methodologies and breakthroughs in the NLP, chatbots have seen vast improvements in recent years. This wiki is meant to give a history of the development of chatbots and insight into the different methodologies used in developing chatbots. One such methodology that has gained traction recently is a Sequence to Sequence (Seq2Seq) learning, a deep learning model which is implemented in the code section of this repository.
 
 ## Motivation
 
-This project was inspired by [this]( https://www.youtube.com/watch?v=dvOnYLDg8_Y&list=PLQVvvaa0QuDdc2k5dwtDTyT9aCja0on8j
-) Youtube tutorial series, Loebner Prize winning chatbot [Mitsuku](https://www.pandorabots.com/mitsuku/), and my Language & Computers linguistics course. This project was a learning experience and way to get familiar with deep learning in the context of natural language processing and linguistics. 
+This project was inspired by [this](https://www.youtube.com/watch?v=dvOnYLDg8_Y&list=PLQVvvaa0QuDdc2k5dwtDTyT9aCja0on8j
+) Youtube tutorial series, Loebner Prize winning chatbot [Mitsuku](https://www.pandorabots.com/mitsuku/), and my Language & Computers linguistics course. This project was a learning experience and way to get familiar with various chatbot development approaches, specifically deep learning, in the contexts of linguistics and natural language processing. 
 
 ## Purpose
 
