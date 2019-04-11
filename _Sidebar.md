@@ -1,8 +1,9 @@
 **Wiki**
 
 * [Home](https://github.com/csshen/chatbot/wiki)
+* [History](https://github.com/csshen/chatbot/wiki/DHistory)
 * [Deep Learning](https://github.com/csshen/chatbot/wiki/Deep-Learning)
-* [Ontology](https://github.com/csshen/chatbot/wiki/Ontology)
+* [Ontologies](https://github.com/csshen/chatbot/wiki/Ontologies)
 
 **Getting Started**
 
