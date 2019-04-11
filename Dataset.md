@@ -1,6 +1,6 @@
-# Dataset
+# Reddit Corpus
 
-In order to train our model so it can get to the point where it can produce meaningful responses, we must provide it with training data. The model improves when more training data is applied, so a sufficiently large dataset should be used. The dataset used for this project comes from Reddit and can be found:
+In order to train our model so it can get to the point where it can produce meaningful responses, we must provide it with training data. The model improves when more training data is applied, so a sufficiently large dataset should be used. The dataset used for this project consists of a Reddit comment corpus and can be found:
 
 [Here](https://www.reddit.com/r/datasets/comments/3bxlg7/i_have_every_publicly_available_reddit_comment/) for direct download and
 
