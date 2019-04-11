@@ -1,5 +1,3 @@
-# Deep Learning
-
 ## Neural Machine Translation
 
 ![](https://github.com/tensorflow/nmt/blob/master/nmt/g3doc/img/encdec.jpg)
