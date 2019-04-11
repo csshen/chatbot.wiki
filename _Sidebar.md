@@ -1,7 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/csshen/chatbot/wiki)
-* [History](https://github.com/csshen/chatbot/wiki/DHistory)
+* [History](https://github.com/csshen/chatbot/wiki/History)
 * [Deep Learning](https://github.com/csshen/chatbot/wiki/Deep-Learning)
 * [Ontologies](https://github.com/csshen/chatbot/wiki/Ontologies)
 
